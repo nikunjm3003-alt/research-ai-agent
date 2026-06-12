@@ -2,7 +2,7 @@
 
 An autonomous research agent that searches the web, scrapes multiple sources, synthesizes findings using Google Gemini, and generates a downloadable PDF report — all from a single topic input.
 
-## Live App
+🔗 **Live Demo:** https://research-ai-agent-evbwdc4ffh5edtbnrckf5k.streamlit.app/
 
 ---
 
